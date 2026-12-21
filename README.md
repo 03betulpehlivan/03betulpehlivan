@@ -2,14 +2,14 @@
 
 <img src="assets/header.svg" alt="Betül Pehlivan — Ex Libris" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=21&duration=3500&pause=1400&color=C6A56B&center=true&vCenter=true&width=640&height=40&lines=%E2%80%9CWe+are+what+we+repeatedly+do.%E2%80%9D;Reading+data+the+way+others+read+old+manuscripts.;Writing+code+by+candlelight+%E2%80%94+and+a+little+caffeine.;Building+quiet+systems+that+work+beautifully." alt="Rotating quotes" />
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=21&duration=3500&pause=1400&color=C6A56B&center=true&vCenter=true&width=640&height=40&lines=%E2%80%9CWe+are+what+we+repeatedly+do.%E2%80%9D;Turning+curiosity+into+insight,+one+discovery+at+a+time.;Building+with+purpose,+learning+with+every+discovery.;Building+quiet+systems+that+work+beautifully." alt="Rotating quotes" />
 
 <br/>
 
 <img src="https://img.shields.io/badge/Computer_Engineering-18251C?style=flat-square&labelColor=0D1117&color=71836A" alt="Computer Engineering" />
 <img src="https://img.shields.io/badge/Machine_Learning-18251C?style=flat-square&labelColor=0D1117&color=C6A56B" alt="Machine Learning" />
 <img src="https://img.shields.io/badge/Data_Analysis-18251C?style=flat-square&labelColor=0D1117&color=75464B" alt="Data Analysis" />
-<img src="https://img.shields.io/badge/Erasmus%2B_Szeged-18251C?style=flat-square&labelColor=0D1117&color=71836A" alt="Erasmus+ Hungary" />
+<img src="https://img.shields.io/badge/Hungary-18251C?style=flat-square&labelColor=0D1117&color=71836A" alt="Hungary" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 

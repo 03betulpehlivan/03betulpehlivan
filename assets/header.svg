@@ -44,7 +44,17 @@
       <circle cx="110" cy="130" r="60" fill="url(#moonGlow)">
         <animate attributeName="opacity" values="0.5;1;0.5" dur="6s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="110" cy="130" r="26" fill="#f3e9d7"/>
+      <!-- a quiet shooting star beside the moon -->
+      <g fill="none" stroke="#f3e9d7" stroke-linecap="round">
+        <path d="M82,82 L101,101" stroke-width="1.6" opacity="0">
+          <animate attributeName="opacity" values="0;0.9;0" keyTimes="0;0.25;1" dur="8s" begin="1s" repeatCount="indefinite"/>
+          <animateTransform attributeName="transform" type="translate" values="-18,-18;0,0;0,0" keyTimes="0;0.25;1" dur="8s" begin="1s" repeatCount="indefinite"/>
+        </path>
+        <path d="M82,82 L101,101" stroke-width="4" opacity="0">
+          <animate attributeName="opacity" values="0;0.18;0" keyTimes="0;0.25;1" dur="8s" begin="1s" repeatCount="indefinite"/>
+          <animateTransform attributeName="transform" type="translate" values="-18,-18;0,0;0,0" keyTimes="0;0.25;1" dur="8s" begin="1s" repeatCount="indefinite"/>
+        </path>
+      </g>      <circle cx="110" cy="130" r="26" fill="#f3e9d7"/>
       <circle cx="122" cy="122" r="24" fill="#10131f"/>
       <path d="M70,300 L70,250 L90,250 L90,230 L110,230 L110,255 L150,255 L150,300 Z" fill="#06080f"/>
     </g>
@@ -57,13 +67,13 @@
     <path d="M750,300 V120 Q750,70 790,40 Q830,70 830,120 V300 Z" fill="#1b0e0c"/>
     <g clip-path="url(#winR)">
       <circle cx="790" cy="200" r="90" fill="url(#glow)">
-        <animate attributeName="opacity" values="0.4;0.95;0.55;1;0.45" dur="2.6s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="80;96;84;98;82" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.62;0.72;0.66;0.74;0.64" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="86;90;87;91;86" dur="6s" repeatCount="indefinite"/>
       </circle>
       <rect x="780" y="215" width="20" height="70" rx="2" fill="#d9c9a8"/>
       <path d="M790,175 Q780,198 790,213 Q800,198 790,175 Z" fill="#ffd27a">
-        <animateTransform attributeName="transform" type="scale" values="1 1;1.1 0.88;0.94 1.08;1 1" dur="1.4s" repeatCount="indefinite" additive="sum"/>
-        <animate attributeName="opacity" values="1;0.75;1;0.85;1" dur="1.4s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="scale" values="1 1;1.025 0.98;0.99 1.02;1 1" dur="4s" repeatCount="indefinite" additive="sum"/>
+        <animate attributeName="opacity" values="1;0.94;1;0.96;1" dur="4s" repeatCount="indefinite"/>
       </path>
     </g>
     <path d="M750,300 V120 Q750,70 790,40 Q830,70 830,120 V300 Z" fill="none" stroke="#b8975a" stroke-width="2.5"/>
