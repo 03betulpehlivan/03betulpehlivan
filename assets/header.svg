@@ -42,17 +42,18 @@
     <path d="M70,300 V120 Q70,70 110,40 Q150,70 150,120 V300 Z" fill="#10131f"/>
     <g clip-path="url(#winL)">
       <circle cx="110" cy="130" r="60" fill="url(#moonGlow)">
-        <animate attributeName="opacity" values="0.5;1;0.5" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.48;0.9;0.58;1;0.48" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="54;64;57;66;54" dur="5s" repeatCount="indefinite"/>
       </circle>
-      <!-- a visible shooting star passing beside the moon -->
-      <g fill="none" stroke="#f3e9d7" stroke-linecap="round">
-        <path d="M82,104 L96,104" stroke-width="1.7">
-          <animateTransform attributeName="transform" type="translate" values="0,0;38,32;38,32;0,0" keyTimes="0;0.32;0.42;1" dur="8s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.12;0.38;0.52;1" dur="8s" repeatCount="indefinite"/>
+      <!-- a bright shooting star crossing beside the moon -->
+      <g fill="none" stroke="#fff4d9" stroke-linecap="round">
+        <path d="M0,0 L24,0" stroke-width="2.4">
+          <animateTransform attributeName="transform" type="translate" values="72,88;132,142;132,142;72,88" keyTimes="0;0.24;0.34;1" dur="6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.27;0.4;1" dur="6s" repeatCount="indefinite"/>
         </path>
-        <path d="M82,104 L96,104" stroke-width="4" opacity="0.2">
-          <animateTransform attributeName="transform" type="translate" values="0,0;38,32;38,32;0,0" keyTimes="0;0.32;0.42;1" dur="8s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0;0.25;0.25;0;0" keyTimes="0;0.12;0.38;0.52;1" dur="8s" repeatCount="indefinite"/>
+        <path d="M0,0 L24,0" stroke-width="5" opacity="0.32">
+          <animateTransform attributeName="transform" type="translate" values="72,88;132,142;132,142;72,88" keyTimes="0;0.24;0.34;1" dur="6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.5;0.5;0;0" keyTimes="0;0.06;0.27;0.4;1" dur="6s" repeatCount="indefinite"/>
         </path>
       </g>
       <circle cx="110" cy="130" r="26" fill="#f3e9d7"/>
