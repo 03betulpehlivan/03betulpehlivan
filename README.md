@@ -9,7 +9,7 @@
 <img src="https://img.shields.io/badge/Computer_Engineering-18251C?style=flat-square&labelColor=0D1117&color=71836A" alt="Computer Engineering" />
 <img src="https://img.shields.io/badge/Machine_Learning-18251C?style=flat-square&labelColor=0D1117&color=C6A56B" alt="Machine Learning" />
 <img src="https://img.shields.io/badge/Data_Analysis-18251C?style=flat-square&labelColor=0D1117&color=75464B" alt="Data Analysis" />
-<img src="https://img.shields.io/badge/Hungary-18251C?style=flat-square&labelColor=0D1117&color=71836A" alt="Hungary" />
+<img src="https://img.shields.io/badge/Erasmus%2B_Hungary-18251C?style=flat-square&labelColor=0D1117&color=71836A" alt="Erasmus+ Hungary" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
