@@ -26,9 +26,9 @@
   measuring latency the way a scholar measures time: patiently, and with great attention to detail.
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
 <a id="the-collection"></a>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <h2 align="center">☾ The Collection ☾</h2>
 
@@ -36,9 +36,9 @@
 
 <p align="center"><a href="#light-a-candle"><img src="assets/shelf/left.svg" width="12.4%" alt="Candles: go to the visitors' altar" /></a><a href="#volume-1"><img src="assets/shelf/1.svg" width="12.4%" alt="Volume I: Breast Cancer Histopathology" /></a><a href="#volume-2"><img src="assets/shelf/2.svg" width="12.4%" alt="Volume II: EUDI Wallet Performance Benchmark" /></a><a href="#volume-3"><img src="assets/shelf/3.svg" width="12.4%" alt="Volume III: Altın Pusulası, the Gold Compass" /></a><a href="#volume-4"><img src="assets/shelf/4.svg" width="12.4%" alt="Volume IV: WedSync" /></a><a href="#volume-5"><img src="assets/shelf/5.svg" width="12.4%" alt="Volume V: Roastify" /></a><a href="#volume-6"><img src="assets/shelf/6.svg" width="12.4%" alt="Volume VI: TuringLab" /></a><a href="#hidden-shelf"><img src="assets/shelf/right.svg" width="12.4%" alt="The library cat: go to the hidden shelf" /></a></p>
 
-<br/>
-
 <a id="volume-1"></a>
+
+<br/>
 
 <a href="https://github.com/03betulpehlivan/breast-cancer-histopathology-classification"><img src="assets/volumes/1-breast-cancer.svg" width="100%" alt="Volume I, Breast Cancer Histopathology. ViT, Swin and ConvNeXt features fused into one decision. 91.46% test accuracy, 96.82% ROC-AUC on 4,974 held-out images." /></a>
 
@@ -60,9 +60,9 @@ The repository also includes Grad-CAM utilities and a Streamlit app for trying t
 
 </details>
 
-<br/>
-
 <a id="volume-2"></a>
+
+<br/>
 
 <a href="https://github.com/03betulpehlivan/eudi-wallet-performance-benchmark"><img src="assets/volumes/2-eudi-wallet.svg" width="100%" alt="Volume II, EUDI Wallet Performance Benchmark. Credentials issued per second: 145 one at a time, 30 with 100 at once, 434 with 500 at once, 707 with 1,000 at once." /></a>
 
@@ -83,9 +83,9 @@ Concurrency is not free. At 100 parallel requests its overhead cost more than it
 
 </details>
 
-<br/>
-
 <a id="volume-3"></a>
+
+<br/>
 
 <a href="https://03betulpehlivan.github.io/turkey-gold-price-forecast/"><img src="assets/volumes/3-gold-compass.svg" width="100%" alt="Volume III, Altın Pusulası, the Gold Compass. A live chart of the Turkish gram gold price with the forecast range for the next days, redrawn every day. Not investment advice." /></a>
 
@@ -105,9 +105,9 @@ This is a student project, not investment advice.
 
 </details>
 
-<br/>
-
 <a id="volume-4"></a>
+
+<br/>
 
 <a href="https://github.com/03betulpehlivan/WedSync"><img src="assets/volumes/4-wedsync.svg" width="100%" alt="Volume IV, WedSync. A guest scans a QR code, a photo flies from the phone, is approved by the hosts and appears live on the venue screen." /></a>
 
@@ -124,9 +124,9 @@ This is a student project, not investment advice.
 
 </details>
 
-<br/>
-
 <a id="volume-5"></a>
+
+<br/>
 
 <a href="https://github.com/03betulpehlivan/Roastify"><img src="assets/volumes/5-roastify.svg" width="100%" alt="Volume V, Roastify. A phone scans a portrait over open flames while a theatre mask changes mood and the Style, Aura and Vibe scores move." /></a>
 
@@ -143,9 +143,9 @@ This is a student project, not investment advice.
 
 </details>
 
-<br/>
-
 <a id="volume-6"></a>
+
+<br/>
 
 <a href="https://github.com/03betulpehlivan/turinglab-betulpehlivan"><img src="assets/volumes/6-turinglab.svg" width="100%" alt="Volume VI, TuringLab. A Turing machine moves along its tape and increments a binary number, step by step." /></a>
 
@@ -161,9 +161,9 @@ The machine in the picture is a real run, computed when the picture is drawn: it
 
 </details>
 
-<br/>
-
 <a id="hidden-shelf"></a>
+
+<br/>
 
 <details>
 <summary>🐈‍⬛ <b>The hidden shelf</b> · <i>you followed the cat</i></summary>
@@ -225,9 +225,9 @@ Works written together with others:
   </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
 <a id="light-a-candle"></a>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <h2 align="center">🕯 Leave a Light 🕯</h2>
 
