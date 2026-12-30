@@ -1,46 +1,4 @@
 {
- "github": {
-  "commits": [
-   [
-    "turkey-gold-price-forecast",
-    "2026-12-30"
-   ],
-   [
-    "iklim-buyuk-veri-analizi",
-    "2026-12-13"
-   ],
-   [
-    "WedSync",
-    "2026-10-06"
-   ],
-   [
-    "Roastify",
-    "2026-10-05"
-   ]
-  ],
-  "languages": [
-   [
-    "Python",
-    0.6299
-   ],
-   [
-    "Dart",
-    0.1303
-   ],
-   [
-    "C#",
-    0.13
-   ],
-   [
-    "JavaScript",
-    0.0599
-   ],
-   [
-    "Kotlin",
-    0.048
-   ]
-  ]
- },
  "gold": {
   "date": "2026-12-30",
   "close": 5930.0,
@@ -341,5 +299,27 @@
     "hi": 6096.695546202263
    }
   ]
- }
+ },
+ "languages": [
+  [
+   "Python",
+   0.6289
+  ],
+  [
+   "Dart",
+   0.1301
+  ],
+  [
+   "C#",
+   0.1298
+  ],
+  [
+   "JavaScript",
+   0.0615
+  ],
+  [
+   "Kotlin",
+   0.0479
+  ]
+ ]
 }
