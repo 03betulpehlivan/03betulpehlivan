@@ -133,18 +133,6 @@
   <img src="assets/divider.svg" width="100%" alt="" />
 </div>
 
-<h2 align="center">❦ Marginalia ❦</h2>
-
-<p align="center"><sub><i>Notes scribbled in the margins of my repositories</i></sub></p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=03betulpehlivan&layout=compact&langs_count=6&custom_title=Most%20Used%20Languages&card_width=400&bg_color=0B0807&border_color=75464B&border_radius=4&title_color=C6A56B&text_color=F3E9D7" alt="Most used languages" width="400" />
-</p>
-
-<div align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
-</div>
-
 <h2 align="center">☽ Currently Reading ☽</h2>
 
 <table align="center">
