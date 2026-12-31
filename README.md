@@ -133,6 +133,18 @@
   <img src="assets/divider.svg" width="100%" alt="" />
 </div>
 
+<h2 align="center">❦ Marginalia ❦</h2>
+
+<p align="center"><sub><i>Notes scribbled in the margins of my repositories</i></sub></p>
+
+<p align="center">
+  <img src="assets/languages.svg" width="720" alt="Most used languages in my public repositories, led by Python, with the projects each language is used in" />
+</p>
+
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
+
 <h2 align="center">☽ Currently Reading ☽</h2>
 
 <table align="center">
