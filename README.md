@@ -104,9 +104,9 @@ A simulator for Turing machines, the simple model that describes what a computer
 
 <h3 align="center"><img src="assets/titles/contributions.svg" width="520" alt="Contributions" /></h3>
 
-<a href="https://github.com/EnesKaraca44/bist30-portfoy-optimizasyonu"><img src="assets/projects/portfoyoptim.svg" width="100%" alt="PortföyOptim, Enes Karaca’s graduation project. Thirty bars are sorted and the first eight turn gold, then the real result of every finished forecast appears, gold when the portfolio was ahead of the BIST 30 index and red when it was behind. Not investment advice." /></a>
+<a href="https://github.com/EnesKaraca44/bist30-portfoy-optimizasyonu"><img src="assets/projects/portfoyoptim.svg" width="100%" alt="PortföyOptim, a KaracaCode product by Enes Karaca. Thirty bars are sorted and the first eight turn gold, then the real result of every finished forecast appears, gold when the portfolio was ahead of the BIST 30 index and red when it was behind. Not investment advice." /></a>
 
-**PortföyOptim** is [Enes Karaca](https://github.com/EnesKaraca44)'s graduation project. Every week it makes new forecasts for the 30 stocks of the BIST 30 index. I contributed to the live website, the automated jobs that keep it up to date, and the public record of its results.
+**PortföyOptim** is a [KaracaCode](https://karacacode.com/tr) product by [Enes Karaca](https://github.com/EnesKaraca44). Every week it makes new forecasts for the 30 stocks of the BIST 30 index. I contributed to the live website, its automated updates and the public record of its results.
 
 <b><a href="https://github.com/EnesKaraca44/bist30-portfoy-optimizasyonu">View Enes's project</a> · <a href="https://eneskaraca44.github.io/bist30-portfoy-optimizasyonu/">Open the live site</a> · Not investment advice</b>
 

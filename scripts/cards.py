@@ -3,6 +3,7 @@ import math
 import random
 
 from art import *
+from titles import LETTERING
 
 W, H = 1000, 372
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -290,6 +291,15 @@ def gold(live):
 
 
 # ------------------------------------------------------------- portfolio (a friend's project)
+def karacacode(x, y, scale):
+    """The logo of Enes Karaca's company, drawn as shapes so that no font is needed."""
+    letters = LETTERING["KARACA CODE"]["letters"]
+    return (f'<g transform="translate({x} {y}) scale({scale})"><g transform="translate(-39 -26.3) scale(1.592)">'
+            f'<path d="M54,52L47,22M50.5,37L37,27M66,52L73,22M69.5,37L83,27" stroke="#e5383b" stroke-width="6.5" stroke-linecap="round" fill="none"/>'
+            f'<path d="M48,57L27,47L42,67ZM72,57L93,47L78,67ZM60,97L44,62L52,51H68L76,62Z" fill="#f1f3f8"/></g>'
+            f'<g transform="translate(147 82)"><path d="{"".join(letters[:6])}" fill="#f1f3f8"/><path d="{"".join(letters[6:])}" fill="#e5383b"/></g></g>')
+
+
 def portfolio(live):
     """Enes Karaca's project. Above: how it works, as a diagram. Below: the real result of every finished forecast."""
     beat, x0, step, ground = 13, 14, 16.2, 140
@@ -317,7 +327,7 @@ def portfolio(live):
            "@keyframes pick{0%,37%{opacity:0}42%,86%{opacity:1}90%,100%{opacity:0}}"
            "@keyframes grow{0%{transform:scaleY(0)}5%,82%{transform:scaleY(1)}86%,100%{transform:scaleY(0)}}")
     scene = (
-        caps(x0, 26, "30 STOCKS RANKED, THE TOP 8 PICKED", 13, GOLD, spacing=2.5) + bars
+        caps(x0, 26, "30 STOCKS RANKED, THE TOP 8 PICKED", 13, GOLD, spacing=2.5) + karacacode(369.5, 6.5, .22) + bars
         + f'<path d="M{x0 - 4},{ground + .5}H{x0 + 30 * step}" stroke="{GOLD_DEEP}" stroke-opacity=".45"/>'
         + f'<g style="animation:pick {beat}s {.5 - beat}s infinite"><path d="M{x0},{ground + 7}v5H{end:.1f}v-5" fill="none" stroke="{FLAME}" stroke-opacity=".8"/>' + text((x0 + end) / 2, ground + 27, "the portfolio", 13, PAPER_DIM, "middle") + "</g>"
         + text(x0 + 30 * step - 7, ground + 27, "how it works, not real figures", 13, SAGE, "end", 'font-style="italic"')
@@ -328,11 +338,11 @@ def portfolio(live):
     )
     won, count = sum(w["ahead"] > 0 for w in live["weeks"]), len(live["weeks"])
     return card(
-        ["PortföyOptim", "Enes Karaca’s graduation project"],
-        ["I contributed to the live website, the", "automated jobs that keep it up to date,", "and the public record of its results."],
+        ["PortföyOptim", "A KaracaCode product"],
+        ["Developed by Enes Karaca. I contributed to", "the live website, its automated updates", "and the public record of its results."],
         [("30", "stocks ranked"), ("8", "in the portfolio"), (f"{won} of {count}", "weeks beat the index")],
         "Python · GitHub Actions · JavaScript · not investment advice", scene, css, "",
-        f"PortföyOptim, Enes Karaca’s graduation project: 30 stocks are ranked and the top 8 become the portfolio. Below, the real result of every finished forecast: the portfolio beat the BIST 30 index in {won} of {count} weeks. Not investment advice.",
+        f"PortföyOptim, a KaracaCode product by Enes Karaca: 30 stocks are ranked and the top 8 become the portfolio. Below, the real result of every finished forecast: the portfolio beat the BIST 30 index in {won} of {count} weeks. Not investment advice.",
         "#12233f")
 
 
