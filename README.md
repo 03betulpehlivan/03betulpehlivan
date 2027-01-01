@@ -102,6 +102,12 @@ A simulator for Turing machines, the simple model that describes what a computer
 
 <b><a href="https://github.com/03betulpehlivan/turinglab-betulpehlivan">View the code</a></b>
 
+<h3 align="center"><img src="assets/titles/contributions.svg" width="520" alt="Contributions" /></h3>
+
+**PortföyOptim** is [Enes Karaca](https://github.com/EnesKaraca44)'s graduation project. Every week it makes new forecasts for the 30 stocks of the BIST 30 index. I contributed to the live website, the automated jobs that keep it up to date, and the public record of its results.
+
+<b><a href="https://github.com/EnesKaraca44/bist30-portfoy-optimizasyonu">View Enes's project</a> · <a href="https://eneskaraca44.github.io/bist30-portfoy-optimizasyonu/">Open the live site</a> · Not investment advice</b>
+
 <h3 align="center"><img src="assets/titles/languages-and-tools.svg" width="520" alt="Languages &amp; Tools" /></h3>
 
 <p align="center">

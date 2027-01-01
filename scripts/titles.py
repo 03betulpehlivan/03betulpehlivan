@@ -41,6 +41,14 @@ def planet_sign():
     return body, css, '<radialGradient id="ball" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#fff4dc"/><stop offset=".4" stop-color="#d9b679"/><stop offset=".8" stop-color="#b98a52"/><stop offset="1" stop-color="#3a1f1c"/></radialGradient>'
 
 
+def twin_sign():
+    """Two stars that turn around each other: work done for somebody else's project."""
+    css = "@keyframes pair{to{transform:rotate(360deg)}}"
+    body = (f'<ellipse rx="26" ry="26" fill="none" stroke="{GOLD}" stroke-width="1.3" stroke-opacity=".55"/>'
+            f'<g style="animation:pair 18s linear infinite"><circle cx="-26" r="10" fill="{PAPER}"/><circle cx="26" r="6.5" fill="{FLAME}"/></g>')
+    return body, css, ""
+
+
 def title(name, sign, seed):
     """Small engraved letters between two small signs, over a thin line. The stars stay in the background."""
     rng, word = random.Random(seed), LETTERING[name]
@@ -64,5 +72,6 @@ def title(name, sign, seed):
 TITLES = {
     "prologue": lambda: title("Prologue", moon_sign, 3),
     "projects": lambda: title("Projects", stars_sign, 5),
+    "contributions": lambda: title("Contributions", twin_sign, 9),
     "languages-and-tools": lambda: title("Languages & Tools", planet_sign, 7),
 }
