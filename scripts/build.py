@@ -2,7 +2,7 @@
 
     python scripts/build.py
 
-The language shares come from GitHub and the gold figures from the project's own site.
+The language shares come from GitHub, the gold and portfolio figures from the projects' own sites.
 If one of them cannot be reached, its picture stays as it was.
 """
 import json
@@ -21,6 +21,7 @@ ASSETS = Path(__file__).resolve().parent.parent / "assets"
 USER = "03betulpehlivan"
 GITHUB_API = "https://api.github.com"
 GOLD_API = f"https://{USER}.github.io/turkey-gold-price-forecast/api/tahmin"
+PORTFOLIO_DATA = "https://eneskaraca44.github.io/bist30-portfoy-optimizasyonu/veri.json"
 
 NOT_CODE = {"Jupyter Notebook", "HTML", "CSS", "SCSS", "CMake"}
 FLUTTER_GENERATED = {"C++", "C", "Swift", "Objective-C", "Kotlin", "Java", "Ruby"}   # platform files that Flutter writes itself
@@ -58,11 +59,20 @@ def gold_figures():
     }
 
 
+def portfolio_figures():
+    """How far the suggested portfolio was ahead of the index in every finished week."""
+    weeks = [{"date": w["gun"], "ahead": w["portfoy"] - w["endeks"]} for w in fetch(PORTFOLIO_DATA)["haftalar"] if w["portfoy"] is not None]
+    if not weeks:
+        raise ValueError("no finished week")
+    return {"weeks": weeks}
+
+
 PICTURES = {
     "header": cover.cover, "tags": cover.tags,
     "erasmus": cards.erasmus,
     "projects/breast-cancer": cards.breast, "projects/eudi-wallet": cards.eudi, "projects/gold-forecast": lambda: cards.gold(gold_figures()),
     "projects/climate": cards.climate, "projects/wedsync": cards.wedsync, "projects/roastify": cards.roastify, "projects/turinglab": cards.turing,
+    "projects/portfoyoptim": lambda: cards.portfolio(portfolio_figures()),
     "galaxy": lambda: tools.galaxy(language_shares()), "footer": night.night,
     **{f"titles/{name}": draw for name, draw in titles.TITLES.items()},
 }
@@ -73,7 +83,7 @@ if __name__ == "__main__":
         path.parent.mkdir(parents=True, exist_ok=True)
         try:
             path.write_text(draw(), encoding="utf-8", newline="\n")
-        except OSError as error:                                          # network trouble
+        except (OSError, ValueError, KeyError, TypeError) as error:       # network trouble, or a site changed its data
             if not path.exists():
                 raise
             print(f"warning: {name} not refreshed ({error})", file=sys.stderr)

@@ -289,6 +289,53 @@ def gold(live):
         f'{live["held95"]} of {live["scored"]} live 95% ranges held. Not investment advice.', "#33240e")
 
 
+# ------------------------------------------------------------- portfolio (a friend's project)
+def portfolio(live):
+    """Enes Karaca's project. Above: how it works, as a diagram. Below: the real result of every finished forecast."""
+    beat, x0, step, ground = 13, 14, 16.2, 140
+    rng = random.Random(8)
+    heights = sorted((rng.uniform(14, 84) for _ in range(30)), reverse=True)
+    places = list(range(30))
+    rng.shuffle(places)
+    bars = ""
+    for rank, (tall, place) in enumerate(zip(heights, places)):
+        x, top = x0 + rank * step, ground - tall
+        candle = f'<path d="M{x + 4.5:.1f},{top - 9:.1f}V{ground}" stroke-width="1.4"/><rect x="{x:.1f}" y="{top:.1f}" width="9" height="{tall:.1f}" rx="1.5" stroke="none"/>'
+        gold = f'<g fill="{FLAME}" stroke="{FLAME}" style="animation:pick {beat}s {rank * .07 - beat:.2f}s infinite">{candle}</g>' if rank < 8 else ""
+        bars += f'<g style="--d:{(place - rank) * step:.1f}px;animation:rank {beat}s {-beat}s ease-in-out infinite"><g fill="#4b5f86" stroke="#4b5f86">{candle}</g>{gold}</g>'
+    end = x0 + 8 * step - 7
+
+    weeks = live["weeks"][-26:]
+    most, wide, zero = max(abs(w["ahead"]) for w in weeks), min(20.4, 484 / len(weeks)), 246
+    record = ""
+    for i, week in enumerate(weeks):
+        tall, up = max(2, 33 * abs(week["ahead"]) / most), week["ahead"] > 0
+        record += (f'<rect x="{x0 + i * wide:.1f}" y="{zero - tall if up else zero:.1f}" width="{wide - 6:.1f}" height="{tall:.1f}" rx="1.5" fill="{FLAME if up else "#b5565c"}" '
+                   f'style="transform-origin:0 {zero}px;animation:grow {beat}s {i * .17 - beat:.2f}s infinite"/>')
+    right, month = x0 + len(weeks) * wide - 6, lambda iso: f"{MONTHS[int(iso[5:7]) - 1]} {iso[:4]}"
+    css = ("@keyframes rank{0%,10%{transform:translateX(var(--d))}36%,88%{transform:translateX(0)}99%,100%{transform:translateX(var(--d))}}"
+           "@keyframes pick{0%,37%{opacity:0}42%,86%{opacity:1}90%,100%{opacity:0}}"
+           "@keyframes grow{0%{transform:scaleY(0)}5%,82%{transform:scaleY(1)}86%,100%{transform:scaleY(0)}}")
+    scene = (
+        caps(x0, 26, "30 STOCKS RANKED, THE TOP 8 PICKED", 13, GOLD, spacing=2.5) + bars
+        + f'<path d="M{x0 - 4},{ground + .5}H{x0 + 30 * step}" stroke="{GOLD_DEEP}" stroke-opacity=".45"/>'
+        + f'<g style="animation:pick {beat}s {.5 - beat}s infinite"><path d="M{x0},{ground + 7}v5H{end:.1f}v-5" fill="none" stroke="{FLAME}" stroke-opacity=".8"/>' + text((x0 + end) / 2, ground + 27, "the portfolio", 13, PAPER_DIM, "middle") + "</g>"
+        + text(x0 + 30 * step - 7, ground + 27, "how it works, not real figures", 13, SAGE, "end", 'font-style="italic"')
+        + caps(x0, 200, "THE REAL RESULT OF EVERY FORECAST", 13, GOLD, spacing=2.5) + record
+        + f'<path d="M{x0 - 4},{zero}H{right + 4:.1f}" stroke="{PAPER_DIM}" stroke-opacity=".5"/>'
+        + text(x0, 300, month(weeks[0]["date"]), 13, SAGE) + text(right, 300, month(weeks[-1]["date"]), 13, SAGE, "end")
+        + text((x0 + right) / 2, 300, "gold: ahead of the index · red: behind it", 13, SAGE, "middle", 'font-style="italic"')
+    )
+    won, count = sum(w["ahead"] > 0 for w in live["weeks"]), len(live["weeks"])
+    return card(
+        ["PortföyOptim", "Enes Karaca’s graduation project"],
+        ["I contributed to the live website, the", "automated jobs that keep it up to date,", "and the public record of its results."],
+        [("30", "stocks ranked"), ("8", "in the portfolio"), (f"{won} of {count}", "weeks beat the index")],
+        "Python · GitHub Actions · JavaScript · not investment advice", scene, css, "",
+        f"PortföyOptim, Enes Karaca’s graduation project: 30 stocks are ranked and the top 8 become the portfolio. Below, the real result of every finished forecast: the portfolio beat the BIST 30 index in {won} of {count} weeks. Not investment advice.",
+        "#12233f")
+
+
 # ------------------------------------------------------------- wedding
 
 def wedsync():
